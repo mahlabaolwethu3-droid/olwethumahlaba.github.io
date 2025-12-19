@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact page for AI/ML professional portfolio - Connect via LinkedIn, download CV, or send a message">
+    <meta name="keywords" content="AI, Machine Learning, Contact, LinkedIn, CV, Resume, Hire, Data Science">
+    <meta name="author" content="Your Name">
+    <title>Contact Me | AI/ML Professional</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="style-contact-me.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Oswald:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="sticky">
+        <label for="drop" class="toggle" id="main-toggle">
+            <span class="nav-icon"></span>
+        </label>
+        <input type="checkbox" id="drop">
+        <ul class="main-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-me.html">About Me</a></li>
+            <li><a href="skill-set.html">Skill-Set</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact-me.html" class="active">Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <h1 class="main-title-large">Let's Connect</h1>
+            <p class="contact-subtitle">Open to AI/ML opportunities, collaborations, and conversations about innovative data solutions</p>
+        </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="contact-container">
+        <div class="contact-grid">
+            <!-- Professional Profiles -->
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fab fa-linkedin fa-3x"></i>
+                </div>
+                <h3 class="contact-title">LinkedIn Profile</h3>
+                <p class="contact-description">View my professional experience, endorsements, and network connections</p>
+                <a href="https://www.linkedin.com/in/olwethu-mahlaba-3876b9357/" target="_blank" class="contact-btn linkedin-btn">
+                    <i class="fab fa-linkedin"></i> Visit My LinkedIn
+                </a>
+                <p class="contact-note">Connect with me for professional opportunities</p>
+            </div>
+
+            <!-- CV Download -->
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-file-pdf fa-3x"></i>
+                </div>
+                <h3 class="contact-title">Download CV</h3>
+                <p class="contact-description">Download my ATS-optimized resume tailored for AI/ML positions</p>
+                <a href="your-cv.pdf" download="Olwethu_AI_ML_CV.pdf" class="contact-btn cv-btn">
+                    <i class="fas fa-download"></i> Download CV (PDF)
+                </a>
+                <p class="contact-note">Updated for AI/ML roles with relevant keywords</p>
+            </div>
+
+            <!-- GitHub -->
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fab fa-github fa-3x"></i>
+                </div>
+                <h3 class="contact-title">GitHub Portfolio</h3>
+                <p class="contact-description">Explore my AI/ML projects, code repositories, and technical contributions</p>
+                <a href="https://github.com/" target="_blank" class="contact-btn github-btn">
+                    <i class="fab fa-github"></i> View GitHub
+                </a>
+                <p class="contact-note">Pinned repositories with live demos available</p>
+            </div>
+
+            <!-- Email Contact -->
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope fa-3x"></i>
+                </div>
+                <h3 class="contact-title">Email Me</h3>
+                <p class="contact-description">Prefer email? Send me a direct message for inquiries or opportunities</p>
+                <a href="mailto:mahlabaolwethu3@gmail.com" class="contact-btn email-btn">
+                    <i class="fas fa-envelope"></i> Send Email
+                </a>
+                <p class="contact-note">Response within 24 hours</p>
+            </div>
+        </div>
+
+    <!-- Quick Contact Form (Optional) -->
+    <section class="contact-form-section">
+        <div class="form-container">
+            <h2 class="section-title">Send a Direct Message</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Select Subject</option>
+                        <option value="job">Job Opportunity</option>
+                        <option value="collab">Collaboration</option>
+                        <option value="question">Technical Question</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="contact-footer">
+        <div class="footer-content">
+            <p>© <span id="current-year"></span> Olwethu Mahlaba | AI/ML Portfolio</p>
+            <p class="footer-links">
+                <a href="www.linkedin.com/in/olwethu-mahlaba-3876b9357" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:mahlabaolwethu3@gmail.com"><i class="fas fa-envelope"></i></a>
+            </p>
+            <p class="footer-note">Open to AI/ML Engineer, Data Scientist, and Machine Learning Specialist roles</p>
+        </div>
+    </footer>
